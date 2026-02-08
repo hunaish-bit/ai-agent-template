@@ -1,0 +1,36 @@
+{
+  "name": "ai-agent-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A production-ready RAG AI Agent template with TypeScript, LangChain.js, ChromaDB, and React",
+  "scripts": {
+    "dev": "pnpm --filter @ai-agent/api dev & pnpm --filter @ai-agent/web dev",
+    "dev:api": "pnpm --filter @ai-agent/api dev",
+    "dev:web": "pnpm --filter @ai-agent/web dev",
+    "cli": "pnpm --filter @ai-agent/cli start",
+    "build": "pnpm -r build",
+    "test": "vitest",
+    "lint": "tsc --noEmit",
+    "clean": "pnpm -r exec rm -rf dist node_modules && rm -rf node_modules"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "rag",
+    "langchain",
+    "chromadb",
+    "typescript",
+    "react"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
